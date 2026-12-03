@@ -42,7 +42,7 @@ def delete_expense():
         print("Invalid expense number.")
 def main():
     while True:
-        print("\n===== EXPENSE TRACKER =====")
+        print("\n===== SMART EXPENSE TRACKER =====")
         print("1. Add an expense")
         print("2. View expenses")
         print("3. Show total")
